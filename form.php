@@ -27,7 +27,7 @@
     <div class="form-card">
         <h1 class="form-title">📋 Анкета</h1>
         
-        <form method="POST" action="">
+     <form method="POST" action="" novalidate>
             <div class="form-row">
                 <div class="form-group">
                     <label for="fullName">ФИО *</label>
@@ -140,4 +140,5 @@
         </form>
     </div>
 </body>
+
 </html>
