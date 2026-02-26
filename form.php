@@ -13,21 +13,10 @@
         </div>
     <?php endif; ?>
     
-    <?php if (!empty($errors)): ?>
-        <div class="message error" style="display: block; max-width: 750px; margin: 20px auto;">
-            <strong>❌ Ошибки заполнения:</strong>
-            <ul style="margin-top: 10px; text-align: left;">
-                <?php foreach ($errors as $field => $error): ?>
-                    <li><?= htmlspecialchars($error) ?></li>
-                <?php endforeach; ?>
-            </ul>
-        </div>
-    <?php endif; ?>
-    
     <div class="form-card">
         <h1 class="form-title">📋 Анкета</h1>
         
-     <form method="POST" action="" novalidate>
+        <form method="POST" action="" novalidate>
             <div class="form-row">
                 <div class="form-group">
                     <label for="fullName">ФИО *</label>
@@ -140,5 +129,4 @@
         </form>
     </div>
 </body>
-
 </html>
