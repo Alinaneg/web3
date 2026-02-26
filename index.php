@@ -4,7 +4,7 @@ header('Content-Type: text/html; charset=UTF-8');
 
 // Параметры подключения к БД (для пользователя u82414)
 $db_user = 'u82414';
-$db_pass = '123'; // Замените на реальный пароль
+$db_pass = '7011793'; // Замените на реальный пароль
 $db_name = 'u82414';
 $db_host = 'localhost';
 
@@ -196,4 +196,5 @@ if (!empty($_GET['save'])) {
         </form>
     </div>
 </body>
+
 </html>
