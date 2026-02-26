@@ -24,14 +24,15 @@ $form_data = $_POST;
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
-    $fullName = trim($_POST['fullName'] ?? '');
-    if (empty($fullName)) {
-        $errors['fullName'] = 'ФИО обязательно для заполнения';
-    } elseif (mb_strlen($fullName) > 150) {
-        $errors['fullName'] = 'ФИО не должно превышать 150 символов';
-    } elseif (!preg_match('/^[а-яёА-ЯЁa-zA-Z\s\-]+$/u', $fullName)) {
-        $errors['fullName'] = 'ФИО может содержать только буквы, пробелы и дефис';
-    }
+
+$fullName = trim($_POST['fullName'] ?? '');
+if (empty($fullName)) {
+    $errors['fullName'] = 'ФИО обязательно для заполнения';
+} elseif (strlen($fullName) > 150) { 
+    $errors['fullName'] = 'ФИО не должно превышать 150 символов';
+} elseif (!preg_match('/^[а-яёА-ЯЁa-zA-Z\s\-]+$/', $fullName)) {  
+    $errors['fullName'] = 'ФИО может содержать только буквы, пробелы и дефис';
+}
 
     $email = trim($_POST['email'] ?? '');
     if (empty($email)) {
@@ -127,4 +128,5 @@ if (isset($_GET['save']) && $_GET['save'] == 1) {
 
 include('form.php');
 ?>
+
 
