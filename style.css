@@ -1,4 +1,4 @@
-/* style.css — красивая форма без открытия */
+
 * {
     margin: 0;
     padding: 0;
@@ -233,4 +233,23 @@ select[multiple] option:checked {
         padding: 14px 28px;
         font-size: 1rem;
     }
+
+}
+
+.error-field {
+    border-color: #f56565 !important;
+    background-color: #fff5f5 !important;
+}
+
+.error-hint {
+    display: block;
+    font-size: 0.75rem;
+    color: #c53030;
+    margin-top: 4px;
+    margin-left: 5px;
+}
+
+.error-field:focus {
+    border-color: #f56565 !important;
+    box-shadow: 0 0 0 3px rgba(245, 101, 101, 0.1) !important;
 }
